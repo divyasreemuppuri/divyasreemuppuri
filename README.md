@@ -71,6 +71,21 @@ distance calculation and personalized travel planning.
 
 **Tech:** React • Spring Boot • MongoDB • Gemini API • Leaflet • OpenWeatherMap
 
+### 🍔 FoodWala – Online Food Ordering System
+
+A full-stack online food ordering platform that allows users to explore restaurants, browse menus, and manage their food orders through a seamless shopping experience.
+
+**Key Features:**
+- Restaurant listings and dynamic menu browsing
+- Restaurant-specific food selection
+- Session-based shopping cart management
+- Add, remove, and update cart item quantities
+- Automatic quantity merging for duplicate food items
+- Cart validation to prevent mixing items from different restaurants
+- Database integration for restaurant and menu management
+
+**Tech:** Java • Java Servlets • JSP • JDBC • MySQL • HTML • CSS • JavaScript
+
 ### 🛒 College Food Cart System
 
 A full-stack college food ordering and digital payment platform built using MongoDB, Express.js, React and Node.js.
@@ -103,13 +118,15 @@ A full-stack learning platform built using MongoDB, Express.js, React and Node.j
 
 ## 💼 Internship Experience
 
-### Full Stack Development Intern — Excel Technologies
+### 💻 Java Full Stack Development Intern — TAP Academy
 
-📅 May 2024 – July 2024
+📅 May 2026 – November 2026
 
-- Developed full-stack web applications using MongoDB, Express.js, React and Node.js.
-- Built responsive interfaces and integrated REST APIs.
-- Worked on database operations, debugging, API integration and Git-based development.
+- Completed six-month training in Java Full Stack Development, covering Core Java, Advanced Java, Spring Boot, Hibernate, and React.js.
+- Developed backend applications using Java, JDBC, Servlets, JSP, and Spring Boot.
+- Implemented CRUD operations and REST APIs for backend application development.
+- Built responsive user interfaces using HTML, CSS, JavaScript, and React.js.
+- Integrated MySQL databases and managed project dependencies using Maven.
 
 ---
 
